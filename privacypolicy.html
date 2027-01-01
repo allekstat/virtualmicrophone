@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade / Privacy Policy — Virtual Microphone</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --border: #334155;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: var(--accent); }
+    hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    code {
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(29, 78, 216, 0.1);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade — Virtual Microphone</h1>
+    <p class="meta"><strong>Última atualização:</strong> 2027-01-01 &bull; <strong>Pacote:</strong> <code>dev.allekstat.virtualmicrophone</code></p>
+
+    <p>O aplicativo <strong>Virtual Microphone</strong> permite usar o microfone do seu dispositivo Android como microfone em um computador Windows na sua própria rede local (Wi-Fi) ou via USB (ADB). Esta política descreve como o aplicativo trata permissões e dados.</p>
+
+    <h2>1. Dados de áudio e uso do microfone</h2>
+    <ul>
+      <li>O aplicativo utiliza a permissão <code>RECORD_AUDIO</code> e um serviço em primeiro plano do tipo <code>microphone</code> exclusivamente quando você toca em <strong>Conectar</strong>.</li>
+      <li>O áudio capturado é transmitido em tempo real <strong>diretamente</strong> para o endereço IP e a porta informados por você (normalmente seu computador Windows executando o receptor Virtual Microphone).</li>
+      <li><strong>Não</strong> gravamos, armazenamos, analisamos ou enviamos seu áudio para servidores do desenvolvedor ou de terceiros.</li>
+      <li>Enquanto o microfone está ativo, uma notificação persistente é exibida com opções para <strong>Silenciar</strong> e <strong>Desconectar</strong>.</li>
+    </ul>
+
+    <h2>2. Segurança da transmissão</h2>
+    <p>A transmissão de áudio entre o dispositivo Android e o receptor Windows é feita diretamente via socket TCP local, <strong>sem criptografia integrada</strong>. Recomendamos utilizar o aplicativo apenas em redes Wi-Fi privadas/confiáveis ou via USB (<code>adb reverse</code>).</p>
+
+    <h2>3. Dados armazenados localmente</h2>
+    <p>Para sua conveniência, apenas o último endereço IP e a última porta informados são salvos localmente no dispositivo (<code>SharedPreferences</code>). Esses dados são excluídos do backup em nuvem do Android e nunca são enviados ao desenvolvedor.</p>
+
+    <h2>4. Coleta, compartilhamento e anúncios</h2>
+    <p>O aplicativo <strong>não</strong> coleta dados pessoais, não exige conta ou login, não exibe anúncios e não utiliza SDKs de analytics, rastreamento ou publicidade de terceiros.</p>
+
+    <h2>5. Contato</h2>
+    <p>Em caso de dúvidas sobre esta política de privacidade, entre em contato pelo e-mail: <strong>rectarygames+virtualmicrophone@gmail.com</strong>.</p>
+
+    <hr />
+
+    <h1>Privacy Policy — Virtual Microphone</h1>
+    <p class="meta"><strong>Last updated:</strong> 2027-01-01 &bull; <strong>Package:</strong> <code>dev.allekstat.virtualmicrophone</code></p>
+
+    <p><strong>Virtual Microphone</strong> lets you use your Android device's microphone on a Windows computer over your local network (Wi-Fi) or USB (ADB). This policy explains how the app handles permissions and data.</p>
+
+    <h2>1. Audio data and microphone usage</h2>
+    <ul>
+      <li>The app uses the <code>RECORD_AUDIO</code> permission and a <code>microphone</code> foreground service exclusively when you tap <strong>Connect</strong>.</li>
+      <li>Captured audio is streamed in real time <strong>directly</strong> to the IP address and port you configure (typically your Windows PC running the Virtual Microphone receiver).</li>
+      <li>We do <strong>not</strong> record, store, analyze, or send your audio to developer servers or third parties.</li>
+      <li>While active, a persistent notification is displayed with <strong>Mute</strong> and <strong>Disconnect</strong> controls.</li>
+    </ul>
+
+    <h2>2. Transport security</h2>
+    <p>Audio is sent directly over a local TCP socket <strong>without built-in encryption</strong>. Use the app only on private, trusted Wi-Fi networks or over USB (<code>adb reverse</code>).</p>
+
+    <h2>3. Locally stored data</h2>
+    <p>For convenience, only your last entered IP address and port are saved locally on your device (<code>SharedPreferences</code>). These preferences are excluded from Android cloud backup and are never sent to the developer.</p>
+
+    <h2>4. Data collection, sharing, and ads</h2>
+    <p>The app does <strong>not</strong> collect personal data, does not require an account or login, contains no ads, and uses no third-party analytics, tracking, or advertising SDKs.</p>
+
+    <h2>5. Contact</h2>
+    <p>If you have any questions about this privacy policy, contact: <strong>rectarygames+virtualmicrophone@gmail.com</strong>.</p>
+  </main>
+</body>
+</html>
